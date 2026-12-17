@@ -20,7 +20,7 @@
     "e2e:install": "playwright install --with-deps chromium"
   },
   "dependencies": {
-    "preact": "^11.2.0",
+    "preact": "^11.3.0",
     "three": "^0.187.0"
   },
   "devDependencies": {
