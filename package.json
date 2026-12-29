@@ -21,13 +21,13 @@
   },
   "dependencies": {
     "preact": "^11.2.0",
-    "three": "^0.187.0"
+    "three": "^0.188.0"
   },
   "devDependencies": {
     "@playwright/test": "^1.65.1",
     "@preact/preset-vite": "^2.10.6",
     "@types/node": "^26.6.6",
-    "@types/three": "^0.187.0",
+    "@types/three": "^0.188.0",
     "@webgpu/types": "^0.1.74",
     "esbuild": "^0.28.2",
     "typescript": "^7.0.2",
